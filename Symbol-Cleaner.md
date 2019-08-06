@@ -1,0 +1,1 @@
+Symbol Cleaner is a text formatting tool that helps you remove the symbols you specify from a large amount of text, preventing unpredictable errors when copying text to others. The tool has a lot of common symbols built in, so you can choose which symbols don't need to be cleared.
